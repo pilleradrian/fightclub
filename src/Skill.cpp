@@ -1,11 +1,16 @@
 #include "Skill.h"
 
-Skill::Skill()
+Skill::Skill(const std::string& name, const std::string& description)
+  : name_(name), description_(description)
 {
-    //ctor
 }
 
-Skill::~Skill()
+const std::string& Skill::getName() const
 {
-    //dtor
+  return name_;
+}
+
+const std::string& Skill::getDescription() const
+{
+  return description_;
 }

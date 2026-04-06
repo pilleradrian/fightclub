@@ -1,0 +1,71 @@
+# depslib dependency file v1.0
+1775486036 source:c:\users\adrian\desktop\fightclub\main.cpp
+	"Game.h"
+
+1775485481 c:\users\adrian\desktop\fightclub\include\game.h
+	"Character.h"
+	<vector>
+
+1775485457 c:\users\adrian\desktop\fightclub\include\character.h
+	<string>
+	<iostream>
+	"Skill.h"
+
+1775485389 c:\users\adrian\desktop\fightclub\include\skill.h
+	<string>
+	<iostream>
+
+1775486050 source:c:\users\adrian\desktop\fightclub\src\character.cpp
+	"Character.h"
+
+1775486133 source:c:\users\adrian\desktop\fightclub\src\drainlife.cpp
+	"DrainLife.h"
+	"Character.h"
+
+1775485385 c:\users\adrian\desktop\fightclub\include\drainlife.h
+	"Skill.h"
+
+1775486092 source:c:\users\adrian\desktop\fightclub\src\fireball.cpp
+	"Fireball.h"
+	"Character.h"
+
+1775485388 c:\users\adrian\desktop\fightclub\include\fireball.h
+	"Skill.h"
+
+1775485998 source:c:\users\adrian\desktop\fightclub\src\game.cpp
+	"Game.h"
+	"Fireball.h"
+	"Slash.h"
+	"Heal.h"
+	"PowerStrike.h"
+	"DrainLife.h"
+	<iostream>
+	<limits>
+	<cstdlib>
+	<ctime>
+
+1775485387 c:\users\adrian\desktop\fightclub\include\slash.h
+	"Skill.h"
+
+1775485387 c:\users\adrian\desktop\fightclub\include\heal.h
+	"Skill.h"
+
+1775485386 c:\users\adrian\desktop\fightclub\include\powerstrike.h
+	"Skill.h"
+
+1775486117 source:c:\users\adrian\desktop\fightclub\src\heal.cpp
+	"Heal.h"
+	"Character.h"
+
+1775486121 source:c:\users\adrian\desktop\fightclub\src\powerstrike.cpp
+	"PowerStrike.h"
+	"Character.h"
+	<cstdlib>
+
+1775486148 source:c:\users\adrian\desktop\fightclub\src\skill.cpp
+	"Skill.h"
+
+1775486161 source:c:\users\adrian\desktop\fightclub\src\slash.cpp
+	"Slash.h"
+	"Character.h"
+
